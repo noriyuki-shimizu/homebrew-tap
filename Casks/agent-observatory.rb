@@ -1,9 +1,9 @@
 cask "agent-observatory" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.1.11"
-  sha256 arm:   "c5217ef2a8b05a681a6c422992ffe78bff1c1871a19b7648985205ea42085ee2",
-         intel: "cd062b3fd335d4a504ccd58248538af7870c15c96f65e167969c15af08507243"
+  version "0.2.0"
+  sha256 arm:   "0820be494856cbb122a01025b168095f02eb3677ff1a62c33376915d842400b7",
+         intel: "e491f1db998bb72d09cb5bed582ae73fa3a67db10a64fd78332dfc8ea16c9f1e"
 
   url "https://github.com/noriyuki-shimizu/agent-observatory/releases/download/v#{version}/Agent-Observatory-#{version}-#{arch}.zip"
   name "Agent Observatory"
